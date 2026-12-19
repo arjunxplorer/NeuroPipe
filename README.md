@@ -15,7 +15,7 @@
 </div>
 
 
-![NeuroPipe demo](./NeuroPipe%20demo.gif)
+<p align="center"><img src="./NeuroPipe%20demo.gif" alt="NeuroPipe demo"></p>
 
 
 ---
